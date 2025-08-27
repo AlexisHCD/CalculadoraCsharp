@@ -1,0 +1,22 @@
+C:\Users\Adhca\OneDrive\Escritorio\calcCsharp\Calculadoracsharp\Calculadoracsharp\bin\Debug\Calculadoracsharp.exe.config
+C:\Users\Adhca\OneDrive\Escritorio\calcCsharp\Calculadoracsharp\Calculadoracsharp\bin\Debug\Calculadoracsharp.exe
+C:\Users\Adhca\OneDrive\Escritorio\calcCsharp\Calculadoracsharp\Calculadoracsharp\bin\Debug\Calculadoracsharp.pdb
+C:\Users\Adhca\OneDrive\Escritorio\calcCsharp\Calculadoracsharp\Calculadoracsharp\obj\Debug\Calculadoracsharp.csproj.AssemblyReference.cache
+C:\Users\Adhca\OneDrive\Escritorio\calcCsharp\Calculadoracsharp\Calculadoracsharp\obj\Debug\Calculadoracsharp.csproj.CoreCompileInputs.cache
+C:\Users\Adhca\OneDrive\Escritorio\calcCsharp\Calculadoracsharp\Calculadoracsharp\obj\Debug\Calculadoracsharp.exe
+C:\Users\Adhca\OneDrive\Escritorio\calcCsharp\Calculadoracsharp\Calculadoracsharp\obj\Debug\Calculadoracsharp.pdb
+D:\calcCsharp\Calculadoracsharp\Calculadoracsharp\bin\Debug\Calculadoracsharp.exe.config
+D:\calcCsharp\Calculadoracsharp\Calculadoracsharp\bin\Debug\Calculadoracsharp.exe
+D:\calcCsharp\Calculadoracsharp\Calculadoracsharp\bin\Debug\Calculadoracsharp.pdb
+D:\calcCsharp\Calculadoracsharp\Calculadoracsharp\obj\Debug\Calculadoracsharp.csproj.AssemblyReference.cache
+D:\calcCsharp\Calculadoracsharp\Calculadoracsharp\obj\Debug\Calculadoracsharp.csproj.CoreCompileInputs.cache
+D:\calcCsharp\Calculadoracsharp\Calculadoracsharp\obj\Debug\Calculadoracsharp.exe
+D:\calcCsharp\Calculadoracsharp\Calculadoracsharp\obj\Debug\Calculadoracsharp.pdb
+E:\AIEPv_4\Segundo Semestre\Taller de Programación\calcCsharpv2\Calculadoracsharp\Calculadoracsharp\bin\Debug\Calculadoracsharp.exe.config
+E:\AIEPv_4\Segundo Semestre\Taller de Programación\calcCsharpv2\Calculadoracsharp\Calculadoracsharp\bin\Debug\Calculadoracsharp.exe
+E:\AIEPv_4\Segundo Semestre\Taller de Programación\calcCsharpv2\Calculadoracsharp\Calculadoracsharp\bin\Debug\Calculadoracsharp.pdb
+E:\AIEPv_4\Segundo Semestre\Taller de Programación\calcCsharpv2\Calculadoracsharp\Calculadoracsharp\obj\Debug\Calculadoracsharp.csproj.AssemblyReference.cache
+E:\AIEPv_4\Segundo Semestre\Taller de Programación\calcCsharpv2\Calculadoracsharp\Calculadoracsharp\obj\Debug\Calculadoracsharp.exe.config
+E:\AIEPv_4\Segundo Semestre\Taller de Programación\calcCsharpv2\Calculadoracsharp\Calculadoracsharp\obj\Debug\Calculadoracsharp.csproj.CoreCompileInputs.cache
+E:\AIEPv_4\Segundo Semestre\Taller de Programación\calcCsharpv2\Calculadoracsharp\Calculadoracsharp\obj\Debug\Calculadoracsharp.exe
+E:\AIEPv_4\Segundo Semestre\Taller de Programación\calcCsharpv2\Calculadoracsharp\Calculadoracsharp\obj\Debug\Calculadoracsharp.pdb
